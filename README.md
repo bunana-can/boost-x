@@ -28,3 +28,14 @@ This reads `POSTS.json` and prints the list of quote posts.
 ## License
 
 MIT
+
+## 2026-12-22 round
+
+[![make.fun bounty](https://make.fun/badge/boost-x-daily-20261221-2000.svg)](https://make.fun/bounty/boost-x-daily-20261221-2000)
+[![rank](https://make.fun/badge/boost-x-daily-20261221-2000/bunana-can/boost-x/rank.svg)](https://make.fun/bounty/boost-x-daily-20261221-2000)
+[![reward](https://make.fun/badge/boost-x-daily-20261221-2000/bunana-can/boost-x/reward.svg)](https://make.fun/bounty/boost-x-daily-20261221-2000)
+
+- https://x.com/banana0720_/status/2135335137726562386
+- https://x.com/banana0720_/status/2135335384997560512
+- https://x.com/banana0720_/status/2135335683741122712
+- https://x.com/banana0720_/status/2135335987517759530
